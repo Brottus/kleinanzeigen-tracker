@@ -14,7 +14,7 @@ APScheduler>=3.10
 requests>=2.31
 
 # Security
-PyJWT>=2.8
+PyJWT>=2.12.1
 cryptography>=41.0
 
 # WSGI Server for Production
