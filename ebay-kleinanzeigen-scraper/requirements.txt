@@ -17,4 +17,4 @@ flask-swagger-ui>=5.0
 gunicorn>=21.2
 
 # Additional for retry logic
-urllib3>=2.0
+urllib3>=2.6.3
