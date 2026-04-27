@@ -2,7 +2,7 @@
 
 # Web Framework
 Flask>=3.0
-Flask-CORS>=4.0
+Flask-CORS>=6.0.2
 
 # API Documentation
 flask-swagger-ui>=5.0
