@@ -1,7 +1,7 @@
 # Service 1: Scraper API - Python Dependencies
 
 # Web Framework
-Flask>=3.0
+Flask>=3.1.3
 Flask-CORS>=4.0
 Werkzeug>=3.0
 
