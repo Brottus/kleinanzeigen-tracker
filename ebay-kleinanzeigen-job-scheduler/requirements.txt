@@ -5,7 +5,7 @@ Flask>=3.0
 Flask-CORS>=4.0
 
 # API Documentation
-flask-swagger-ui>=5.0
+flask-swagger-ui>=5.32.4
 
 # Job Scheduling
 APScheduler>=3.10
