@@ -11,7 +11,7 @@ flask-swagger-ui>=5.0
 APScheduler>=3.10
 
 # HTTP Requests
-requests>=2.31
+requests>=2.33.1
 
 # Security
 PyJWT>=2.8
