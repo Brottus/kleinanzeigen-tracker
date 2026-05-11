@@ -14,7 +14,7 @@ requests>=2.31
 flask-swagger-ui>=5.0
 
 # WSGI Server for Production
-gunicorn>=21.2
+gunicorn>=26.0.0
 
 # Additional for retry logic
 urllib3>=2.0
