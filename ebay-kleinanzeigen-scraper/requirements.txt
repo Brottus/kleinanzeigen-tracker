@@ -8,7 +8,7 @@ Werkzeug>=3.0
 # Web Scraping
 beautifulsoup4>=4.12
 lxml>=5.0
-requests>=2.31
+requests>=2.34.2
 
 # API Documentation
 flask-swagger-ui>=5.0
