@@ -11,7 +11,7 @@ lxml>=5.0
 requests>=2.31
 
 # API Documentation
-flask-swagger-ui>=5.0
+flask-swagger-ui>=5.32.6
 
 # WSGI Server for Production
 gunicorn>=21.2
